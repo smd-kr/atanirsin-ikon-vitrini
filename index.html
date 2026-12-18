@@ -1,0 +1,1603 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Atanırsın · 10 Uygulama İkonu Vitrini</title>
+  <meta name="description" content="Atanırsın (KPSS Çalışma, Tercih ve Atama) uygulaması için hazırlanan 10 farklı uygulama ikonu adayı. Telefon ana ekranı, Play Store ve Android maske önizlemeleriyle karşılaştır ve favorini paylaş.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Atanırsın · 10 Uygulama İkonu Vitrini">
+  <meta property="og:description" content="10 farklı tasarım yönünü telefon ana ekranında, Play Store'da ve farklı maskelerde incele; ilk 3 favorini seçip paylaş.">
+  <meta property="og:url" content="https://smd-kr.github.io/atanirsin-ikon-vitrini/">
+  <meta property="og:image" content="https://smd-kr.github.io/atanirsin-ikon-vitrini/web/og-preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="665">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Atanırsın · 10 Uygulama İkonu Vitrini">
+  <meta name="twitter:description" content="KPSS çalışma ve atama uygulaması Atanırsın için 10 yeni ikon adayı.">
+  <meta name="twitter:image" content="https://smd-kr.github.io/atanirsin-ikon-vitrini/web/og-preview.jpg">
+  <link rel="icon" type="image/png" href="magaza_512/01-zirve-a.png">
+  <style>
+    @font-face {
+      font-family: "Plus Jakarta Sans";
+      src: url("fonts/PlusJakartaSans-Variable.ttf") format("truetype");
+      font-weight: 200 800;
+      font-display: swap;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    :root {
+      --bg: #F7F7F2;
+      --surface: #FFFFFF;
+      --surface-alt: #EFF2F7;
+      --ink: #152951;
+      --ink-2: #3A4A68;
+      --muted: #5C6B84;
+      --border: #D8DFE9;
+      --border-strong: #B8C4D6;
+      --primary: #234DC4;
+      --primary-soft: #E8EEFF;
+      --accent: #D9531E;
+      --accent-soft: #FFF1E8;
+      --ok: #157347;
+      --ok-soft: #E6F5EC;
+      --mask-radius: 22.5%;
+      --shadow-card: 0 1px 2px rgba(21, 41, 81, 0.04);
+      --shadow-elev: 0 12px 32px rgba(21, 41, 81, 0.08);
+    }
+
+    body.dark {
+      --bg: #101826;
+      --surface: #182235;
+      --surface-alt: #212E46;
+      --ink: #F2F5FC;
+      --ink-2: #CED8EA;
+      --muted: #9AA9C4;
+      --border: #2C3A54;
+      --border-strong: #415477;
+      --primary: #8EB1FF;
+      --primary-soft: #1F3154;
+      --accent: #FF8A47;
+      --accent-soft: #3B2318;
+      --ok: #5BD196;
+      --ok-soft: #173327;
+      --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.25);
+      --shadow-elev: 0 14px 36px rgba(0, 0, 0, 0.35);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-feature-settings: "liga" 0;
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.45;
+      padding-bottom: 92px;
+    }
+
+    button, a {
+      font: inherit;
+      color: inherit;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+
+    button:focus-visible, a:focus-visible {
+      outline: 3px solid var(--primary);
+      outline-offset: 2px;
+    }
+
+    .wrap {
+      width: min(1240px, 92%);
+      margin: 0 auto;
+    }
+
+    /* Header */
+    .topbar {
+      padding: 28px 0 20px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .eyebrow {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--primary);
+    }
+
+    h1 {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(30px, 3.6vw, 44px);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.08;
+    }
+
+    .subtitle {
+      margin: 4px 0 0;
+      font-size: 14.5px;
+      color: var(--muted);
+      max-width: 660px;
+    }
+
+    .top-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      font-size: 13px;
+      font-weight: 650;
+      text-decoration: none;
+      transition: border-color 0.15s, background 0.15s;
+    }
+
+    .btn-ghost:hover { border-color: var(--primary); color: var(--primary); }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border-radius: 10px;
+      border: 1px solid transparent;
+      background: var(--ink);
+      color: var(--bg);
+      font-size: 13px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: opacity 0.15s, transform 0.12s;
+    }
+
+    .btn-primary:hover { opacity: 0.92; }
+    .btn-primary:active { transform: scale(0.98); }
+
+    /* Control Strip */
+    .toolbar {
+      margin: 22px 0 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .seg-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 4px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--surface);
+      flex-wrap: wrap;
+    }
+
+    .seg-btn {
+      border: 0;
+      background: transparent;
+      padding: 8px 13px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 650;
+      color: var(--muted);
+      transition: background 0.15s, color 0.15s;
+    }
+
+    .seg-btn[aria-pressed="true"] {
+      background: var(--ink);
+      color: var(--bg);
+    }
+
+    .seg-btn:not([aria-pressed="true"]):hover {
+      color: var(--primary);
+      background: var(--surface-alt);
+    }
+
+    .filter-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .safe-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 13px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      font-size: 13px;
+      font-weight: 650;
+      color: var(--ink-2);
+    }
+
+    .safe-toggle[aria-pressed="true"] {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    /* 10-Icon Grid */
+    .grid-10 {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      position: relative;
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-radius: 18px;
+      padding: 16px 14px 14px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      text-align: center;
+      box-shadow: var(--shadow-card);
+      transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease, background 0.16s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-2px);
+      border-color: var(--border-strong);
+      box-shadow: var(--shadow-elev);
+    }
+
+    .card.active {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+    }
+
+    .card-hit {
+      border: 0;
+      background: transparent;
+      padding: 0;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 11px;
+      text-align: center;
+    }
+
+    .icon-frame {
+      position: relative;
+      width: 82%;
+      max-width: 154px;
+      aspect-ratio: 1;
+      border-radius: var(--mask-radius);
+      overflow: hidden;
+      transition: border-radius 0.2s ease;
+      box-shadow: 0 6px 18px rgba(15, 25, 45, 0.14);
+      background: var(--surface-alt);
+    }
+
+    .icon-frame::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      box-shadow: inset 0 0 0 1px rgba(21, 41, 81, 0.12);
+      pointer-events: none;
+    }
+
+    body.dark .icon-frame::after {
+      box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.14);
+    }
+
+    .icon-frame img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+    }
+
+    /* Optional Android Adaptive Safe-Zone guide (66% diameter circle) */
+    .safe-ring {
+      display: none;
+      position: absolute;
+      inset: 17%;
+      border-radius: 50%;
+      border: 1.5px dashed rgba(255, 110, 40, 0.92);
+      box-shadow: 0 0 0 999px rgba(0, 0, 0, 0.18);
+      pointer-events: none;
+    }
+
+    body.show-safe .safe-ring { display: block; }
+
+    .card-meta {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 3px;
+      width: 100%;
+    }
+
+    .card-title-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: center;
+      gap: 6px;
+      font-size: 14.5px;
+      font-weight: 750;
+      letter-spacing: -0.02em;
+    }
+
+    .card-num {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .card.active .card-title-row,
+    .card.active .card-num { color: var(--primary); }
+
+    .card-tag {
+      font-size: 11.5px;
+      color: var(--muted);
+      font-weight: 550;
+    }
+
+    .fav-btn {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--muted);
+      transition: background 0.15s, color 0.15s, border-color 0.15s, transform 0.12s;
+    }
+
+    .fav-btn:hover { border-color: var(--accent); color: var(--accent); }
+    .fav-btn[aria-pressed="true"] {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #FFFFFF;
+    }
+    .fav-btn:active { transform: scale(0.92); }
+
+    .fav-rank {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      min-width: 24px;
+      height: 24px;
+      padding: 0 7px;
+      border-radius: 6px;
+      background: var(--accent);
+      color: #FFFFFF;
+      font-size: 11px;
+      font-weight: 800;
+      display: none;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .card.is-fav .fav-rank { display: inline-flex; }
+
+    /* Live Preview Studio */
+    .studio-heading {
+      margin: 34px 0 14px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .studio-heading h2 {
+      margin: 0;
+      font-family: Georgia, serif;
+      font-size: clamp(22px, 2.4vw, 28px);
+      font-weight: 700;
+      letter-spacing: -0.025em;
+    }
+
+    .studio-heading span {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .studio {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr 1fr;
+      gap: 18px;
+      align-items: stretch;
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .panel-label {
+      font-size: 11.5px;
+      font-weight: 750;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    /* Panel 1: Concept & Scale Test */
+    .detail-top {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .detail-hero-icon {
+      width: 108px;
+      flex-shrink: 0;
+      aspect-ratio: 1;
+      border-radius: var(--mask-radius);
+      overflow: hidden;
+      position: relative;
+      box-shadow: 0 10px 24px rgba(15, 25, 45, 0.16);
+      transition: border-radius 0.2s ease;
+    }
+
+    .detail-hero-icon img { width: 100%; height: 100%; display: block; }
+
+    .detail-title {
+      margin: 0;
+      font-family: Georgia, serif;
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+    }
+
+    .detail-style {
+      display: inline-block;
+      margin-top: 6px;
+      padding: 3px 9px;
+      border-radius: 6px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-size: 11.5px;
+      font-weight: 700;
+    }
+
+    .detail-desc {
+      margin: 0;
+      font-size: 13.8px;
+      color: var(--ink-2);
+      line-height: 1.55;
+    }
+
+    .spec-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+
+    .spec-item {
+      background: var(--surface-alt);
+      border-radius: 10px;
+      padding: 9px 11px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .spec-k { font-size: 11px; color: var(--muted); font-weight: 600; }
+    .spec-v {
+      font-size: 13px;
+      font-weight: 750;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .swatch-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 4px;
+      border: 1px solid rgba(0, 0, 0, 0.18);
+      flex-shrink: 0;
+    }
+
+    .scale-strip {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: var(--surface-alt);
+    }
+
+    .scale-sample {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      color: var(--muted);
+      font-weight: 650;
+    }
+
+    .scale-sample .mini-box {
+      border-radius: var(--mask-radius);
+      overflow: hidden;
+      box-shadow: 0 2px 6px rgba(15, 25, 45, 0.15);
+      transition: border-radius 0.2s ease;
+    }
+
+    .scale-sample .mini-box img { width: 100%; height: 100%; display: block; }
+
+    .action-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: auto;
+    }
+
+    .action-row a {
+      text-align: center;
+      padding: 10px 12px;
+      border-radius: 10px;
+      font-size: 12.8px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    /* Panel 2: Realistic Phone Home Screen */
+    .phone-wall-toggle {
+      display: inline-flex;
+      gap: 4px;
+      background: var(--surface-alt);
+      padding: 3px;
+      border-radius: 8px;
+    }
+
+    .phone-wall-toggle button {
+      border: 0;
+      background: transparent;
+      padding: 4px 8px;
+      border-radius: 6px;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--muted);
+    }
+
+    .phone-wall-toggle button[aria-pressed="true"] {
+      background: var(--surface);
+      color: var(--ink);
+      box-shadow: 0 1px 2px rgba(0,0,0,0.08);
+    }
+
+    .phone-screen {
+      border-radius: 24px;
+      padding: 14px 16px 18px;
+      border: 4px solid #1E2738;
+      background: linear-gradient(165deg, #DFE8F5 0%, #EDF2F8 55%, #F6EFE4 100%);
+      color: #14223B;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      flex: 1;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .phone-screen.wall-dark {
+      background: linear-gradient(165deg, #101A2D 0%, #172742 60%, #1F2A3E 100%);
+      color: #F4F7FC;
+    }
+
+    .phone-status {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11px;
+      font-weight: 750;
+      opacity: 0.82;
+    }
+
+    .phone-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px 10px;
+      margin: auto 0;
+    }
+
+    .app-slot {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .app-tile {
+      width: 48px;
+      height: 48px;
+      border-radius: var(--mask-radius);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      box-shadow: 0 3px 8px rgba(10, 20, 38, 0.18);
+      transition: border-radius 0.2s ease;
+      position: relative;
+    }
+
+    .app-tile img { width: 100%; height: 100%; display: block; }
+
+    .app-slot.highlight .app-tile {
+      box-shadow: 0 0 0 2.5px #FF7A1A, 0 6px 14px rgba(10, 20, 38, 0.25);
+    }
+
+    .app-name {
+      font-size: 10.5px;
+      font-weight: 600;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 100%;
+    }
+
+    .app-slot.highlight .app-name { font-weight: 800; }
+
+    .phone-dock {
+      display: flex;
+      justify-content: space-around;
+      padding: 8px 10px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.55);
+    }
+
+    .phone-screen.wall-dark .phone-dock {
+      background: rgba(255, 255, 255, 0.09);
+    }
+
+    .dock-dot {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      opacity: 0.85;
+    }
+
+    /* Panel 3: Google Play Store + Current Comparison */
+    .play-card {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      background: var(--bg);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .play-head {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .play-icon {
+      width: 68px;
+      height: 68px;
+      border-radius: 15px;
+      overflow: hidden;
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(15, 25, 45, 0.14);
+    }
+
+    .play-icon img { width: 100%; height: 100%; display: block; }
+
+    .play-info h3 {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 750;
+      letter-spacing: -0.02em;
+    }
+
+    .play-dev {
+      font-size: 12px;
+      color: var(--ok);
+      font-weight: 700;
+      margin-top: 2px;
+    }
+
+    .play-stats {
+      font-size: 11.5px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    .play-install {
+      width: 100%;
+      padding: 9px;
+      border-radius: 9px;
+      background: #157347;
+      color: #FFFFFF;
+      text-align: center;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .compare-box {
+      border-top: 1px solid var(--border);
+      padding-top: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      gap: 10px;
+      margin-top: auto;
+    }
+
+    .cmp-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .cmp-col small {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .cmp-tile {
+      width: 56px;
+      height: 56px;
+      border-radius: var(--mask-radius);
+      overflow: hidden;
+      box-shadow: 0 3px 10px rgba(15, 25, 45, 0.14);
+      transition: border-radius 0.2s ease;
+    }
+
+    .cmp-tile img { width: 100%; height: 100%; display: block; }
+
+    .cmp-arrow {
+      font-size: 20px;
+      color: var(--muted);
+      font-weight: 700;
+    }
+
+    /* Sticky Share Vote Tray */
+    .vote-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      box-shadow: 0 -8px 24px rgba(15, 25, 45, 0.1);
+      z-index: 40;
+      padding: 12px 0;
+    }
+
+    .vote-inner {
+      width: min(1240px, 92%);
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .vote-picks {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-size: 13px;
+    }
+
+    .vote-picks strong { font-weight: 750; }
+
+    .pick-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 9px 4px 5px;
+      border-radius: 8px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .pick-chip img {
+      width: 20px;
+      height: 20px;
+      border-radius: 5px;
+      display: block;
+    }
+
+    .vote-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .btn-wa {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 9px 14px;
+      border-radius: 10px;
+      border: 0;
+      background: #157347;
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .btn-wa:hover { opacity: 0.92; }
+
+    .toast {
+      position: fixed;
+      top: 18px;
+      left: 50%;
+      transform: translateX(-50%) translateY(-16px);
+      background: var(--ink);
+      color: var(--bg);
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 700;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s, transform 0.2s;
+      z-index: 60;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    footer {
+      margin-top: 36px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    /* Mask Presets */
+    body.mask-squircle { --mask-radius: 22.5%; }
+    body.mask-circle { --mask-radius: 50%; }
+    body.mask-play { --mask-radius: 20%; }
+    body.mask-square { --mask-radius: 4px; }
+
+    /* Responsive */
+    @media (max-width: 1080px) {
+      .grid-10 { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+      .studio { grid-template-columns: 1fr 1fr; }
+      .panel.panel-play { grid-column: 1 / -1; }
+    }
+
+    @media (max-width: 820px) {
+      .grid-10 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+      .studio { grid-template-columns: 1fr; }
+      .card { padding: 14px 10px 12px; }
+      .icon-frame { width: 78%; max-width: 138px; }
+    }
+
+    @media (max-width: 520px) {
+      .wrap { width: 94%; }
+      .topbar { padding: 20px 0 16px; }
+      .seg-group { width: 100%; }
+      .seg-btn { flex: 1; text-align: center; padding: 8px 6px; font-size: 12px; }
+      .detail-top { align-items: flex-start; }
+      .detail-hero-icon { width: 84px; }
+      .detail-title { font-size: 22px; }
+      .vote-inner { justify-content: center; text-align: center; }
+      .vote-picks { justify-content: center; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; }
+    }
+  </style>
+</head>
+<body class="mask-squircle">
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <div class="wrap">
+    <header class="topbar">
+      <div class="brand-group">
+        <span class="eyebrow">Atanırsın · KPSS Çalışma, Tercih ve Atama</span>
+        <h1>10 Uygulama İkonu Adayı</h1>
+        <p class="subtitle">Her bir tasarım tam kare (1024×1024) ve Android Adaptive Icon %64 güvenli alanına göre hazırlandı. Bir ikona dokunup telefon ekranında test et, en beğendiğin 3 tanesini yıldızlayıp paylaş.</p>
+      </div>
+      <div class="top-actions">
+        <button id="themeBtn" class="btn-ghost" type="button" aria-pressed="false">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <span>Koyu Zemin</span>
+        </button>
+        <a class="btn-ghost" href="karsilastirma_10_ikon.png" download="Atanirsin-10-Ikon-Karsilastirma.png">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <span>10'lu Özet Görsel</span>
+        </a>
+      </div>
+    </header>
+
+    <section class="toolbar" aria-label="Önizleme ayarları">
+      <div class="seg-group" role="group" aria-label="İkon maskesi">
+        <button class="seg-btn" type="button" data-mask="mask-squircle" aria-pressed="true">Squircle</button>
+        <button class="seg-btn" type="button" data-mask="mask-circle" aria-pressed="false">Yuvarlak (Pixel)</button>
+        <button class="seg-btn" type="button" data-mask="mask-play" aria-pressed="false">Play Store</button>
+        <button class="seg-btn" type="button" data-mask="mask-square" aria-pressed="false">Tam Kare</button>
+      </div>
+
+      <div class="filter-row">
+        <button id="safeBtn" class="safe-toggle" type="button" aria-pressed="false">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke-dasharray="4 3"/></svg>
+          <span>Güvenli Alan Çizgisi</span>
+        </button>
+      </div>
+    </section>
+
+    <section id="iconGrid" class="grid-10" aria-label="10 ikon adayı"></section>
+
+    <div class="studio-heading" id="studioHeading">
+      <h2>Canlı Önizleme Stüdyosu</h2>
+      <span>Seçili ikonun gerçek telefon ekranı, Google Play görünümü ve küçük boyut okunabilirliği</span>
+    </div>
+
+    <section class="studio" aria-label="Seçili ikon ayrıntı ve önizleme">
+      <!-- Panel 1: Concept Details & Scale -->
+      <article class="panel">
+        <div class="panel-label">
+          <span id="detailCode">ADAY 01</span>
+          <button id="copyLinkBtn" class="btn-ghost" type="button" style="padding:5px 10px;font-size:11.5px;">Bu İkonun Linkini Kopyala</button>
+        </div>
+
+        <div class="detail-top">
+          <div class="detail-hero-icon">
+            <img id="detailImg" src="" alt="">
+            <div class="safe-ring"></div>
+          </div>
+          <div>
+            <h3 id="detailTitle" class="detail-title"></h3>
+            <span id="detailStyle" class="detail-style"></span>
+          </div>
+        </div>
+
+        <p id="detailDesc" class="detail-desc"></p>
+
+        <div class="spec-grid">
+          <div class="spec-item">
+            <span class="spec-k">Zemin Rengi</span>
+            <span class="spec-v"><span id="detailSwatch" class="swatch-dot"></span><span id="detailHex"></span></span>
+          </div>
+          <div class="spec-item">
+            <span class="spec-k">Android Uyumluluk</span>
+            <span class="spec-v" style="color:var(--ok);">%64 Güvenli Alan</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="panel-label" style="margin-bottom:8px;"><span>Küçültme Okunabilirlik Testi</span></div>
+          <div class="scale-strip">
+            <div class="scale-sample">
+              <div class="mini-box" style="width:64px;height:64px;"><img id="scale64" src="" alt=""></div>
+              <span>64 px</span>
+            </div>
+            <div class="scale-sample">
+              <div class="mini-box" style="width:48px;height:48px;"><img id="scale48" src="" alt=""></div>
+              <span>48 px</span>
+            </div>
+            <div class="scale-sample">
+              <div class="mini-box" style="width:32px;height:32px;"><img id="scale32" src="" alt=""></div>
+              <span>32 px</span>
+            </div>
+            <div class="scale-sample">
+              <div class="mini-box" style="width:24px;height:24px;"><img id="scale24" src="" alt=""></div>
+              <span>24 px</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="action-row">
+          <a id="dl512" class="btn-primary" href="#" download>Play Store (512 px)</a>
+          <a id="dl1024" class="btn-ghost" href="#" download>Ana Dosya (1024 px)</a>
+        </div>
+      </article>
+
+      <!-- Panel 2: Live Phone Home Screen -->
+      <article class="panel">
+        <div class="panel-label">
+          <span>Telefon Ana Ekranı</span>
+          <div class="phone-wall-toggle" role="group" aria-label="Duvar kağıdı">
+            <button id="wallLight" type="button" aria-pressed="true">Açık</button>
+            <button id="wallDark" type="button" aria-pressed="false">Koyu</button>
+          </div>
+        </div>
+
+        <div id="phoneScreen" class="phone-screen">
+          <div class="phone-status">
+            <span>09:41</span>
+            <span>5G · %94</span>
+          </div>
+
+          <div class="phone-grid">
+            <div class="app-slot">
+              <div class="app-tile" style="background:#25D366;color:#fff;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1.1.1-1.8-.1-1.8-.6-3.7-2-5-3.9-.8-1.2-1.2-2.4-1.2-3.4 0-.9.4-1.5.9-1.9.3-.2.6-.3.9-.3h.6c.2 0 .5.1.7.6l.8 2c.1.3.1.6-.1.8l-.5.6c-.2.2-.2.4-.1.7.5.9 1.3 1.7 2.2 2.2.3.1.5.1.7-.1l.6-.7c.2-.2.5-.3.8-.1l1.9.9c.3.1.5.3.5.6 0 .3 0 .6-.1.8z"/></svg>
+              </div>
+              <span class="app-name">Mesajlar</span>
+            </div>
+
+            <div class="app-slot">
+              <div class="app-tile" style="background:#FFFFFF;color:#1D3461;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1D3461" stroke-width="2.2" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="3"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="16" y1="2" x2="16" y2="6"/></svg>
+              </div>
+              <span class="app-name">Takvim</span>
+            </div>
+
+            <div class="app-slot highlight">
+              <div class="app-tile">
+                <img id="phoneAppIcon" src="" alt="Atanırsın uygulama ikonu">
+              </div>
+              <span class="app-name">Atanırsın</span>
+            </div>
+
+            <div class="app-slot">
+              <div class="app-tile" style="background:#EA4335;color:#fff;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="9.5 7.5 17 12 9.5 16.5"/></svg>
+              </div>
+              <span class="app-name">Video</span>
+            </div>
+
+            <div class="app-slot">
+              <div class="app-tile" style="background:#0F5F80;color:#fff;">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>
+              </div>
+              <span class="app-name">Haritalar</span>
+            </div>
+
+            <div class="app-slot">
+              <div class="app-tile" style="background:#F4B400;color:#1D2433;">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg>
+              </div>
+              <span class="app-name">Notlar</span>
+            </div>
+
+            <div class="app-slot">
+              <div class="app-tile" style="background:#263248;color:#DCE6F7;">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.01a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+              </div>
+              <span class="app-name">Ayarlar</span>
+            </div>
+
+            <div class="app-slot">
+              <div class="app-tile" style="background:#3B82F6;color:#fff;">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><line x1="3" y1="12" x2="21" y2="12"/><path d="M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+              </div>
+              <span class="app-name">Tarayıcı</span>
+            </div>
+          </div>
+
+          <div class="phone-dock" aria-hidden="true">
+            <span class="dock-dot" style="background:#16A34A;"></span>
+            <span class="dock-dot" style="background:#2563EB;"></span>
+            <span class="dock-dot" style="background:#EA580C;"></span>
+            <span class="dock-dot" style="background:#475569;"></span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Panel 3: Google Play Store & Current Comparison -->
+      <article class="panel panel-play">
+        <div class="panel-label">
+          <span>Google Play Mağaza Önizlemesi</span>
+        </div>
+
+        <div class="play-card">
+          <div class="play-head">
+            <div class="play-icon"><img id="playIcon" src="" alt=""></div>
+            <div class="play-info">
+              <h3>Atanırsın – KPSS Tercih &amp; Atama</h3>
+              <div class="play-dev">Atanırsın · Eğitim</div>
+              <div class="play-stats">Görsel notlar · Atlas · İlan &amp; Taban puan</div>
+            </div>
+          </div>
+          <div class="play-install">Yükle</div>
+        </div>
+
+        <div class="compare-box">
+          <div class="cmp-col">
+            <div class="cmp-tile"><img src="web/mevcut-zirve.png" alt="Mevcut Zirve ikonu"></div>
+            <span>Mevcut İkon</span>
+            <small>Geçici Zirve</small>
+          </div>
+          <div class="cmp-arrow" aria-hidden="true">→</div>
+          <div class="cmp-col">
+            <div class="cmp-tile"><img id="cmpNewImg" src="" alt="Seçili yeni ikon"></div>
+            <span id="cmpNewName">Yeni Aday</span>
+            <small id="cmpNewNum">01</small>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <footer>
+      <span>Atanırsın · KPSS Çalışma &amp; Atama Uygulaması İkon Değerlendirme Vitrini</span>
+      <span>Hesap veya veri toplama yoktur; favoriler yalnız cihazında saklanır.</span>
+    </footer>
+  </div>
+
+  <!-- Sticky Shareable Vote Bar -->
+  <aside class="vote-bar" aria-label="Favori seçimi ve paylaşım">
+    <div class="vote-inner">
+      <div class="vote-picks" id="votePicks">
+        <strong>Favorilerin (en fazla 3):</strong>
+        <span style="color:var(--muted);">Kartların sağ üstündeki yıldıza dokunarak ilk 3'ünü seç.</span>
+      </div>
+      <div class="vote-actions">
+        <button id="copyVoteBtn" class="btn-primary" type="button">Seçimimi Kopyala</button>
+        <a id="waShareBtn" class="btn-wa" href="#" target="_blank" rel="noopener noreferrer">WhatsApp'ta Paylaş</a>
+      </div>
+    </div>
+  </aside>
+
+  <script>
+    const ICONS = [
+      {
+        num: "01",
+        slug: "01-zirve-a",
+        name: "Zirve A",
+        style: "Mimari Monogram",
+        tag: "Zirve + A harfi",
+        hex: "#182A4E",
+        desc: "Uygulamanın Zirve görsel kimliğini ve Atanırsın adının baş harfini tek mimari silüette birleştirir. Fildişi ana dağ, kobalt iç katman ve sıcak gün doğumu vurgusuyla küçük boyutta bile hemen seçilir."
+      },
+      {
+        num: "02",
+        slug: "02-atama-muhru",
+        name: "Atama Mührü",
+        style: "Stüdyo El İşçiliği",
+        tag: "Resmî onay & güven",
+        hex: "#1E2E48",
+        desc: "Atanırsın sözünün doğrudan görsel karşılığı: fırçalanmış pirinç çerçeveli zümrüt resmî onay mührü. Uygulama içindeki 44 stüdyo amblemiyle birebir aynı malzeme ve ışık dilini taşır."
+      },
+      {
+        num: "03",
+        slug: "03-tercih-pusulasi",
+        name: "Tercih Pusulası",
+        style: "Stüdyo El İşçiliği",
+        tag: "Atlas & tercih yönü",
+        hex: "#12424E",
+        desc: "Coğrafya/Tarih harita atlasları ile Puanımla Nereye tercih rehberini tek simgede buluşturur. Derin petrol yeşili zemin üzerinde pirinç kasa ve mandalina kuzey ibresiyle yön ve netlik hissi verir."
+      },
+      {
+        num: "04",
+        slug: "04-imza-kalemi",
+        name: "İmza Kalemi",
+        style: "Editoryal Amblem",
+        tag: "Atama kararnamesi",
+        hex: "#19294C",
+        desc: "Yukarı bakan yontulmuş dolma kalem ucu hem sınava hazırlığı hem atama kararnamesine atılan imzayı simgeler; fildişi ve şampanya altını yüzeyleriyle aynı anda güçlü bir A silüeti çizer."
+      },
+      {
+        num: "05",
+        slug: "05-bilgi-ve-atama",
+        name: "Bilgi ve Atama",
+        style: "Modern Katmanlı",
+        tag: "Çalışma + atama bir arada",
+        hex: "#224BBB",
+        desc: "Uygulamanın en büyük farkı olan sınav hazırlığı ve atama takibini birleştirir. Canlı Zirve kobalt mavisi üzerinde açık çalışma kitabından yükselen mandalina onay şeridi mağazada yüksek kontrast sunar."
+      },
+      {
+        num: "06",
+        slug: "06-kamu-kapisi",
+        name: "Kamu Kapısı",
+        style: "Mimari Monogram · Açık Zemin",
+        tag: "Kamu kadrosu prestiji",
+        hex: "#F3EFE4",
+        desc: "Büyük A monogramının içinde üç yalın kamu sütunu ve kiremit-mandalina başlık çizgisi. Sıcak parşömen krem zemini sayesinde koyu renkli uygulamalar arasında ana ekranda ilk bakışta ayrışır."
+      },
+      {
+        num: "07",
+        slug: "07-optik-ve-onay",
+        name: "Optik ve Onay",
+        style: "Dokunsal Kart · Açık Zemin",
+        tag: "Anında KPSS tanınırlığı",
+        hex: "#F2EFE5",
+        desc: "Her KPSS adayının saniyede tanıdığı optik sınav formu ve üzerinde kabartmalı mandalina onay işareti. Açık fildişi zemin, koyu lacivert kart ve sıcak turuncu tik ile yüksek okunabilirlik sağlar."
+      },
+      {
+        num: "08",
+        slug: "08-yukselen-basamaklar",
+        name: "Yükselen Basamaklar",
+        style: "Modern Geometrik",
+        tag: "Net artışı & taban puan",
+        hex: "#15243E",
+        desc: "Her gün deneme netlerini artırıp hedef kadronun taban puanını aşma fikrini anlatır. Yalın beyaz A formu üzerinde mandalinadan filiz yeşiline yükselen üç izometrik basamak enerjik bir marka imzası verir."
+      },
+      {
+        num: "09",
+        slug: "09-atama-dosyasi",
+        name: "Atama Dosyası",
+        style: "Stüdyo El İşçiliği · Açık Zemin",
+        tag: "Görsel notlar & dosya",
+        hex: "#EAE3D6",
+        desc: "Görsel çalışma notları ve resmî atama dosyasını lacivert ciltli, pirinç tokalı ve altın A kabartmalı şık bir defterde toplar. Uygulama içi stüdyo amblemleriyle kusursuz bütünlük kurar."
+      },
+      {
+        num: "10",
+        slug: "10-safak-yolu",
+        name: "Şafak Yolu",
+        style: "Editoryal Rozet",
+        tag: "Zirveye uzanan yol",
+        hex: "#162644",
+        desc: "Sabahın erken saatlerindeki KPSS çalışma azmini ve atanma anının şafağını simgeler. Katmanlı mavi-petrol zirveler arasından yükselen altın yol ve kayısı güneşi sıcak, insani bir hikâye sunar."
+      }
+    ];
+
+    const STORE_KEY = "atanirsin_ikon_favoriler_v1";
+    let favorites = [];
+    try {
+      const saved = JSON.parse(localStorage.getItem(STORE_KEY) || "[]");
+      if (Array.isArray(saved)) {
+        favorites = saved.filter(s => ICONS.some(i => i.slug === s)).slice(0, 3);
+      }
+    } catch (_) {}
+
+    let activeSlug = ICONS[0].slug;
+    const hashSlug = location.hash.replace(/^#/, "");
+    if (ICONS.some(i => i.slug === hashSlug)) {
+      activeSlug = hashSlug;
+    }
+
+    const gridEl = document.getElementById("iconGrid");
+    const toastEl = document.getElementById("toast");
+    let toastTimer = null;
+
+    function showToast(msg) {
+      toastEl.textContent = msg;
+      toastEl.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toastEl.classList.remove("show"), 2300);
+    }
+
+    function saveFavorites() {
+      try { localStorage.setItem(STORE_KEY, JSON.stringify(favorites)); } catch (_) {}
+    }
+
+    function makeStarSvg(filled) {
+      const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+      svg.setAttribute("width", "16");
+      svg.setAttribute("height", "16");
+      svg.setAttribute("viewBox", "0 0 24 24");
+      svg.setAttribute("fill", filled ? "currentColor" : "none");
+      svg.setAttribute("stroke", "currentColor");
+      svg.setAttribute("stroke-width", "2");
+      svg.setAttribute("aria-hidden", "true");
+      const poly = document.createElementNS("http://www.w3.org/2000/svg", "polygon");
+      poly.setAttribute("points", "12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2");
+      svg.appendChild(poly);
+      return svg;
+    }
+
+    function renderGrid() {
+      gridEl.textContent = "";
+      ICONS.forEach(item => {
+        const favIdx = favorites.indexOf(item.slug);
+        const isFav = favIdx !== -1;
+        const isActive = item.slug === activeSlug;
+
+        const card = document.createElement("div");
+        card.className = "card" + (isActive ? " active" : "") + (isFav ? " is-fav" : "");
+
+        const rank = document.createElement("span");
+        rank.className = "fav-rank";
+        rank.textContent = isFav ? `#${favIdx + 1}` : "";
+        card.appendChild(rank);
+
+        const favBtn = document.createElement("button");
+        favBtn.type = "button";
+        favBtn.className = "fav-btn";
+        favBtn.setAttribute("aria-pressed", String(isFav));
+        favBtn.setAttribute("aria-label", `${item.name} favori ${isFav ? "çıkar" : "ekle"}`);
+        favBtn.appendChild(makeStarSvg(isFav));
+        favBtn.addEventListener("click", e => {
+          e.stopPropagation();
+          toggleFavorite(item.slug);
+        });
+        card.appendChild(favBtn);
+
+        const hit = document.createElement("button");
+        hit.type = "button";
+        hit.className = "card-hit";
+        hit.setAttribute("aria-pressed", String(isActive));
+        hit.addEventListener("click", () => {
+          selectIcon(item.slug, true);
+        });
+
+        const frame = document.createElement("div");
+        frame.className = "icon-frame";
+
+        const img = document.createElement("img");
+        img.src = `web/${item.slug}.webp`;
+        img.alt = `${item.num} ${item.name} uygulama ikonu`;
+        img.width = 512;
+        img.height = 512;
+        img.loading = "eager";
+        frame.appendChild(img);
+
+        const ring = document.createElement("div");
+        ring.className = "safe-ring";
+        frame.appendChild(ring);
+
+        const meta = document.createElement("div");
+        meta.className = "card-meta";
+
+        const titleRow = document.createElement("div");
+        titleRow.className = "card-title-row";
+
+        const numSpan = document.createElement("span");
+        numSpan.className = "card-num";
+        numSpan.textContent = item.num;
+
+        const nameSpan = document.createElement("span");
+        nameSpan.textContent = item.name;
+
+        titleRow.appendChild(numSpan);
+        titleRow.appendChild(nameSpan);
+
+        const tagSpan = document.createElement("span");
+        tagSpan.className = "card-tag";
+        tagSpan.textContent = item.tag;
+
+        meta.appendChild(titleRow);
+        meta.appendChild(tagSpan);
+
+        hit.appendChild(frame);
+        hit.appendChild(meta);
+        card.appendChild(hit);
+        gridEl.appendChild(card);
+      });
+    }
+
+    function renderStudio() {
+      const item = ICONS.find(i => i.slug === activeSlug) || ICONS[0];
+      const webSrc = `web/${item.slug}.webp`;
+
+      document.getElementById("detailCode").textContent = `ADAY ${item.num} / 10`;
+      document.getElementById("detailTitle").textContent = item.name;
+      document.getElementById("detailStyle").textContent = item.style;
+      document.getElementById("detailDesc").textContent = item.desc;
+      document.getElementById("detailHex").textContent = item.hex;
+      document.getElementById("detailSwatch").style.background = item.hex;
+
+      const detailImg = document.getElementById("detailImg");
+      detailImg.src = webSrc;
+      detailImg.alt = `${item.name} uygulama ikonu`;
+
+      ["scale64", "scale48", "scale32", "scale24"].forEach(id => {
+        const el = document.getElementById(id);
+        el.src = webSrc;
+        el.alt = `${item.name} küçük boyut önizleme`;
+      });
+
+      document.getElementById("phoneAppIcon").src = webSrc;
+      document.getElementById("playIcon").src = webSrc;
+      document.getElementById("cmpNewImg").src = webSrc;
+      document.getElementById("cmpNewName").textContent = item.name;
+      document.getElementById("cmpNewNum").textContent = `Aday ${item.num}`;
+
+      const dl512 = document.getElementById("dl512");
+      dl512.href = `magaza_512/${item.slug}.png`;
+      dl512.download = `Atanirsin-${item.slug}-512px.png`;
+
+      const dl1024 = document.getElementById("dl1024");
+      dl1024.href = `tam_1024/${item.slug}.png`;
+      dl1024.download = `Atanirsin-${item.slug}-1024px.png`;
+    }
+
+    function buildVoteMessage() {
+      const url = location.href.split("#")[0];
+      if (favorites.length === 0) {
+        const cur = ICONS.find(i => i.slug === activeSlug) || ICONS[0];
+        return `Atanırsın ikon önerim: ${cur.num} ${cur.name}\nVitrin: ${url}#${cur.slug}`;
+      }
+      const list = favorites.map((slug, idx) => {
+        const it = ICONS.find(i => i.slug === slug);
+        return `${idx + 1}. ${it.num} ${it.name}`;
+      }).join("\n");
+      return `Atanırsın ikon favorilerim:\n${list}\n\nVitrin: ${url}`;
+    }
+
+    function renderVoteBar() {
+      const box = document.getElementById("votePicks");
+      box.textContent = "";
+
+      const label = document.createElement("strong");
+      label.textContent = favorites.length > 0 ? `Favorilerin (${favorites.length}/3):` : "Favorilerin (en fazla 3):";
+      box.appendChild(label);
+
+      if (favorites.length === 0) {
+        const hint = document.createElement("span");
+        hint.style.color = "var(--muted)";
+        hint.textContent = "Kartların sağ üstündeki yıldıza dokunarak ilk 3'ünü seç.";
+        box.appendChild(hint);
+      } else {
+        favorites.forEach((slug, idx) => {
+          const it = ICONS.find(i => i.slug === slug);
+          if (!it) return;
+          const chip = document.createElement("span");
+          chip.className = "pick-chip";
+          const im = document.createElement("img");
+          im.src = `web/${it.slug}.webp`;
+          im.alt = "";
+          const txt = document.createElement("span");
+          txt.textContent = `${idx + 1}. ${it.num} ${it.name}`;
+          chip.appendChild(im);
+          chip.appendChild(txt);
+          box.appendChild(chip);
+        });
+      }
+
+      const msg = buildVoteMessage();
+      document.getElementById("waShareBtn").href = `https://wa.me/?text=${encodeURIComponent(msg)}`;
+    }
+
+    function toggleFavorite(slug) {
+      const idx = favorites.indexOf(slug);
+      if (idx !== -1) {
+        favorites.splice(idx, 1);
+      } else {
+        if (favorites.length >= 3) {
+          showToast("En fazla 3 favori seçebilirsin; birini çıkarıp yenisini ekleyebilirsin.");
+          return;
+        }
+        favorites.push(slug);
+      }
+      saveFavorites();
+      renderGrid();
+      renderVoteBar();
+    }
+
+    function selectIcon(slug, scrollOnMobile) {
+      activeSlug = slug;
+      history.replaceState(null, "", `#${slug}`);
+      renderGrid();
+      renderStudio();
+      renderVoteBar();
+      if (scrollOnMobile && window.innerWidth <= 820) {
+        document.getElementById("studioHeading").scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    }
+
+    // Mask switcher
+    document.querySelectorAll("[data-mask]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const cls = btn.getAttribute("data-mask");
+        document.body.classList.remove("mask-squircle", "mask-circle", "mask-play", "mask-square");
+        document.body.classList.add(cls);
+        document.querySelectorAll("[data-mask]").forEach(b => b.setAttribute("aria-pressed", String(b === btn)));
+      });
+    });
+
+    // Safe-zone guide toggle
+    const safeBtn = document.getElementById("safeBtn");
+    safeBtn.addEventListener("click", () => {
+      const on = document.body.classList.toggle("show-safe");
+      safeBtn.setAttribute("aria-pressed", String(on));
+    });
+
+    // Dark/Light surface toggle
+    const themeBtn = document.getElementById("themeBtn");
+    themeBtn.addEventListener("click", () => {
+      const dark = document.body.classList.toggle("dark");
+      themeBtn.setAttribute("aria-pressed", String(dark));
+      themeBtn.querySelector("span").textContent = dark ? "Açık Zemin" : "Koyu Zemin";
+    });
+
+    // Phone wallpaper toggle
+    const phoneScreen = document.getElementById("phoneScreen");
+    const wallLight = document.getElementById("wallLight");
+    const wallDark = document.getElementById("wallDark");
+    wallLight.addEventListener("click", () => {
+      phoneScreen.classList.remove("wall-dark");
+      wallLight.setAttribute("aria-pressed", "true");
+      wallDark.setAttribute("aria-pressed", "false");
+    });
+    wallDark.addEventListener("click", () => {
+      phoneScreen.classList.add("wall-dark");
+      wallLight.setAttribute("aria-pressed", "false");
+      wallDark.setAttribute("aria-pressed", "true");
+    });
+
+    // Copy helpers
+    async function copyText(text, successMsg) {
+      try {
+        await navigator.clipboard.writeText(text);
+        showToast(successMsg);
+      } catch (_) {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        ta.remove();
+        showToast(successMsg);
+      }
+    }
+
+    document.getElementById("copyVoteBtn").addEventListener("click", () => {
+      copyText(buildVoteMessage(), "Seçimin panoya kopyalandı!");
+    });
+
+    document.getElementById("copyLinkBtn").addEventListener("click", () => {
+      const item = ICONS.find(i => i.slug === activeSlug) || ICONS[0];
+      const url = `${location.href.split("#")[0]}#${item.slug}`;
+      copyText(url, `${item.num} ${item.name} bağlantısı kopyalandı!`);
+    });
+
+    // Init
+    renderGrid();
+    renderStudio();
+    renderVoteBar();
+  </script>
+</body>
+</html>

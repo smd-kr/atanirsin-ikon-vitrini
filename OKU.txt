@@ -1,0 +1,28 @@
+Atanırsın · 10 Uygulama İkonu Vitrini (2026)
+
+Bu klasörde Atanırsın (KPSS Çalışma, Tercih ve Atama) uygulaması için
+Google Play ve Android Adaptive Icon en iyi uygulamalarına (tam kare,
+köşe maskesiz, %64 güvenli alan merkezli) göre hazırlanmış 10 ikon adayı yer alır.
+
+Klasör yapısı:
+- index.html                Etkileşimli karşılaştırma vitrini (canlı siteyle birebir)
+- karsilastirma_10_ikon.png 10 adayın yan yana yüksek çözünürlüklü özet görseli
+- tam_1024/                 1024 x 1024 ana PNG dosyaları (Android Adaptive Icon kaynağı)
+- magaza_512/               512 x 512 Google Play Store yüklemeye hazır PNG dosyaları
+- web/                      Hızlı yüklenen WebP sürümleri ve paylaşım önizleme görseli
+- fonts/                    Plus Jakarta Sans (OFL lisansı dahil)
+
+10 Aday ve Zemin Renkleri:
+01  Zirve A               #182A4E
+02  Atama Mührü           #1E2E48
+03  Tercih Pusulası       #12424E
+04  İmza Kalemi           #19294C
+05  Bilgi ve Atama        #224BBB
+06  Kamu Kapısı           #F3EFE4
+07  Optik ve Onay         #F2EFE5
+08  Yükselen Basamaklar   #15243E
+09  Atama Dosyası         #EAE3D6
+10  Şafak Yolu            #162644
+
+Not: Bu klasördeki dosyalar yalnızca tasarım değerlendirmesi içindir;
+mobil uygulamanın yüklü simgesini değiştirmez.
